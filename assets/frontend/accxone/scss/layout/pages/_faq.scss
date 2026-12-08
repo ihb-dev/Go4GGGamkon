@@ -1,0 +1,14 @@
+@use "../../utils" as *;
+
+/*----------------------------------------*/
+/* Faq style
+/*----------------------------------------*/
+.faq-question-thumb {
+    text-align: center;
+    img {
+        height: 325px;
+        @media #{$xs} {
+            height: 300px;
+        }
+    }
+}

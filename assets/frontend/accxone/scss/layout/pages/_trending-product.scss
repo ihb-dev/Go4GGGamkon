@@ -1,0 +1,63 @@
+@use "../../utils" as *;
+
+/*----------------------------------------*/
+/*  trending-product
+/*----------------------------------------*/
+.trending-product {
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.all-browsing-history {
+  position: relative;
+  .myBrowsingHistorySwiper {
+    padding-inline-end: 14px;
+    padding-inline-start: 14px;
+    padding-bottom: 50px;
+
+    .swiper-pagination-bullet {
+      background: #ffccd0;
+      opacity: 1;
+
+      &.swiper-pagination-bullet-active {
+        background: var(--td-primary);
+        width: 30px;
+        border-radius: 5px;
+      }
+    }
+  }
+
+  .browsing-history-next {
+    position: absolute;
+    top: 40%;
+    transform: translateY(-40%);
+    inset-inline-end: 0px;
+    z-index: 1;
+  }
+  .browsing-history-prev {
+    position: absolute;
+    top: 40%;
+    transform: translateY(-40%);
+    inset-inline-start: 0px;
+    z-index: 10;
+  }
+
+  .browsing-history-swiper-btn {
+    display: flex;
+    width: 30px;
+    height: 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    border-radius: 41px;
+    background: var(--td-white);
+    box-shadow: 0 0 6px 0 rgba(0, 0, 0, 0.16);
+
+    &.swiper-button-disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+    }
+  }
+}

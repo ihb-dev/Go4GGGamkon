@@ -1,0 +1,1 @@
+INSERT INTO `themes` (`id`, `name`, `type`, `status`, `created_at`, `updated_at`) VALUES (NULL, 'accxone', 'site', '1', '2023-07-04 18:47:28', '2025-12-17 10:29:57')

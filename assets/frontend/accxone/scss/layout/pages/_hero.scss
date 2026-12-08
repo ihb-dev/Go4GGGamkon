@@ -1,0 +1,137 @@
+@use "../../utils" as *;
+
+/*----------------------------------------*/
+/*  3.2.2 Hero
+/*----------------------------------------*/
+.hero-area {
+  padding-top: 40px;
+  padding-bottom: 80px;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  overflow: hidden;
+
+  @media #{$lg,$md,$xs} {
+    padding-bottom: 120px;
+  }
+
+  @media #{$md,$xs} {
+    padding-top: 50px;
+  }
+
+  .full-hero-area {
+    position: relative;
+
+    .hero-left {
+      .hero-left-content {
+        .website-title {
+          color: var(--td-white);
+          font-size: 56px;
+          font-weight: 700;
+          line-height: normal;
+          margin-bottom: 16px;
+
+          @media #{$xl} {
+            font-size: 50px;
+          }
+
+          @media #{$lg} {
+            font-size: 40px;
+          }
+
+          @media #{$md} {
+            font-size: 40px;
+          }
+
+          @media #{$xs} {
+            font-size: 30px;
+          }
+
+          @media #{$sm} {
+            font-size: 35px;
+          }
+        }
+
+        .website-description {
+          color: var(--td-white);
+          font-size: 18px;
+          font-weight: 400;
+          line-height: normal;
+          width: 70%;
+
+          @media #{$xl,$lg,$md,$xs} {
+            width: 82%;
+          }
+
+          @media #{$xs} {
+            width: 100%;
+            font-size: 16px;
+          }
+        }
+
+        .hero-stats {
+          margin-top: 40px;
+          display: flex;
+          flex-wrap: wrap;
+          gap: 30px;
+
+          .positive-review {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            .right-content {
+              h6 {
+                color: var(--td-white);
+                font-size: 20px;
+                font-weight: 700;
+                line-height: normal;
+                margin-bottom: 5px;
+              }
+
+              p {
+                color: var(--td-white);
+                font-size: 14px;
+                font-weight: 400;
+                line-height: normal;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .hero-right {
+      .hero-right-content {
+        margin-inline-start: 50px;
+
+        @media #{$lg,$md,$xs} {
+          margin-inline-start: 0px;
+        }
+
+        .hero-img {
+          img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+          }
+        }
+      }
+    }
+
+    .category-area {
+      position: absolute;
+      bottom: -50px;
+      inset-inline-start: 0;
+      width: 100%;
+
+      @media #{$lg,$md,$xs} {
+        bottom: -90px;
+      }
+
+      .myCategorySwiper {
+        padding: 0 1px;
+      }
+    }
+  }
+}

@@ -1,0 +1,294 @@
+@use '../../utils' as *;
+
+/*----------------------------------------*/
+/* Product styles
+/*----------------------------------------*/
+.single-product-item {
+    background: var(--td-white);
+    border-radius: 16px;
+    border: 1px solid rgba(48, 48, 48, 0.16);
+    border-width: 1px;
+    padding: 4px 4px;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+
+    &:hover {
+        border-color: transparent;
+
+        box-shadow: 4px 4px 40px rgba(62, 54, 131, 0.1);
+
+        .product-thumb {
+            img {
+                transform: scale(1.03);
+            }
+        }
+    }
+
+    .product-thumb {
+        position: relative;
+        overflow: hidden;
+        border-radius: 12px;
+
+        img {
+            height: 180px;
+            width: 100%;
+
+        }
+
+        a {
+            display: block;
+        }
+    }
+
+    .content-wrap {
+        padding: 12px;
+    }
+
+    .product-info {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 10px;
+
+        .wishlist-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            padding: 4px;
+            cursor: pointer;
+
+            svg {
+                transition: fill 0.3s ease, stroke 0.3s ease;
+
+            }
+
+            &.stroked {
+                svg * {
+                    fill: var(--td-primary);
+                    fill-opacity: 1;
+                }
+            }
+        }
+    }
+
+    .product-rating {
+        width: 68.72px;
+        background: rgba($primary, $alpha: 0.04);
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        padding: 4px 7px;
+
+        .text {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--td-heading);
+        }
+    }
+
+    .product-contents {
+        .title {
+            font-size: 18px;
+            font-weight: 500;
+            margin-bottom: 4px;
+            color: var(--td-black);
+
+            &:hover {
+                a {
+                    color: var(--td-primary);
+                }
+            }
+        }
+
+        .author {
+            font-size: 14px;
+            font-weight: 400;
+            color: rgba($heading, $alpha: 0.6);
+
+            span {
+                color: var(--td-heading);
+            }
+        }
+
+        .price-info {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 10px;
+        }
+
+        .price {
+            color: var(--td-heading);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+
+            .current-price {
+                color: var(--td-primary);
+                font-size: 16px;
+                font-weight: 600;
+            }
+
+            .old-price {
+                font-size: 13px;
+                color: rgba($heading, $alpha: 0.8);
+                text-decoration: line-through;
+            }
+        }
+
+        .offer {
+            .offer-count {
+                font-size: 13px;
+                font-weight: 600;
+                color: rgba($heading, $alpha: 1);
+            }
+        }
+    }
+}
+
+// Product Badge
+.product-badge {
+    z-index: 1;
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+
+    &::before {
+        content: '';
+        position: absolute;
+        -webkit-transform: translate3d(0, 0, 0);
+        top: 0;
+        display: block;
+        border-top: 60px solid var(--td-primary);
+        border-inline-start: 0;
+        border-inline-end: 60px solid transparent;
+        inset-inline-end: auto;
+        inset-inline-start: 0;
+        z-index: -1;
+    }
+
+    .badge-icon {
+        top: 7px;
+        position: relative;
+        inset-inline-start: 7px;
+
+        img {
+            width: 18px;
+            height: 18px;
+        }
+    }
+
+    &.is-trading {
+        &::before {
+            border-top-color: #00BCD4;
+        }
+    }
+}
+
+// Flash Sale Product
+.flash-sale-product {
+    background: var(--td-white);
+    border: 1px solid rgba(48, 48, 48, 0.16);
+    border-radius: 16px;
+    padding: 8px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    .product-thumb {
+        position: relative;
+        overflow: hidden;
+        border-radius: 12px;
+        flex: 0 0 auto;
+
+        a {
+            display: block;
+
+            img {
+                height: 100px;
+                width: 108px;
+
+                @media #{$xs} {
+                    height: 9cqb;
+                    width: 80px;
+                }
+
+            }
+        }
+    }
+
+    .product-contents {
+        .title {
+            font-size: 18px;
+            font-weight: 500;
+            margin-bottom: 4px;
+            color: var(--td-black);
+
+            &:hover {
+                a {
+                    color: var(--td-primary);
+                }
+            }
+        }
+
+        .author {
+            font-size: 14px;
+            font-weight: 400;
+            color: rgba($heading, $alpha: 0.6);
+
+            span {
+                color: var(--td-heading);
+            }
+        }
+
+        .price {
+            color: var(--td-heading);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+
+            .current-price {
+                color: var(--td-primary);
+                font-size: 16px;
+                font-weight: 600;
+            }
+
+            .old-price {
+                font-size: 13px;
+                color: rgba($heading, $alpha: 0.8);
+                text-decoration: line-through;
+            }
+        }
+
+        .price-info {
+            margin-top: 12px;
+        }
+    }
+
+    .product-badge {
+        width: 42px;
+        height: 42px;
+
+        &::before {
+            border-top-width: 42px;
+            border-inline-end-width: 42px;
+        }
+
+        .badge-icon {
+            top: 4px;
+            inset-inline-start: 5px;
+
+            img {
+                width: 16px;
+                height: 16px;
+            }
+        }
+    }
+}

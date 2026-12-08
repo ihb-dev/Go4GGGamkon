@@ -1,0 +1,98 @@
+@use "../utils" as *;
+
+/*----------------------------------------*/
+/* Alert styles
+/*----------------------------------------*/
+.td-alert-box {
+    background: var(--td-white);
+    z-index: 1;
+    position: relative;
+    transition: 0.3s;
+    align-items: center;
+    width: 351px;
+    border-radius: 10px;
+    margin-top: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    @media #{$xs} {
+        width: 300px;
+    }
+
+    .alert-content {
+        padding: 16px;
+        padding-inline-start: 60px;
+        position: relative;
+
+        .alert-icon {
+            position: absolute;
+            inset-inline-start: 14px;
+            top: -20px;
+        }
+
+        .alert-title {
+            font-size: 18px;
+            font-weight: 500;
+            color: var(--td-white);
+
+            @media #{$xs} {
+                font-size: 14px;
+            }
+        }
+
+        .alert-message {
+            font-size: 14px;
+            position: relative;
+            margin-top: 2px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+    }
+
+    .close-btn {
+        padding: 5px;
+        position: absolute;
+        inset-inline-end: 8px;
+        top: 8px;
+
+        svg {
+            width: 20px;
+            height: 20px;
+
+            path {
+                fill: var(--td-white);
+            }
+        }
+    }
+
+    .open-here {
+        position: absolute;
+        inset-inline-end: 10px;
+        bottom: 10px;
+
+        svg {
+            width: 20px;
+            height: 20px;
+
+            path {
+                stroke: var(--td-white);
+            }
+        }
+    }
+
+    &.hidden {
+        opacity: 0;
+        transform: translateY(-50%, 20px);
+        pointer-events: none;
+    }
+}
+
+.alert-show-status {
+    position: fixed;
+    top: 20px;
+    inset-inline-end: 16px;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}

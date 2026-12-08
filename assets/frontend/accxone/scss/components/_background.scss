@@ -1,0 +1,24 @@
+@use "../utils" as *;
+
+/*----------------------------------------*/
+/* Background Css
+/*----------------------------------------*/
+.white-bg {
+    background-color: var(--td-white);
+}
+
+.black-bg {
+    background-color: var(--td-black);
+}
+
+.primary-bg {
+    background-color: var(--td-primary);
+}
+
+.gray-bg {
+    background-color: var(--td-gray);
+}
+
+.festive-fennec-bg {
+    background-color: rgba(255, 84, 99, 0.1);
+}

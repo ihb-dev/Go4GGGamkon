@@ -1,0 +1,49 @@
+@use '../../utils' as *;
+
+/*----------------------------------------*/
+/* Category styles
+/*----------------------------------------*/
+.all-categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.all-category-item {
+    display: block;
+    text-align: center;
+    padding: 28px 16px;
+    background: var(--td-white);
+    box-shadow: 0px 2.5px 20px rgba(0, 0, 0, 0.06);
+    border-radius: 8px;
+    border: 1px solid transparent;
+    transition: all 0.3s ease-in-out;
+
+    &:hover {
+        border-color: rgba($primary, $alpha: 0.4);
+    }
+
+    .icon {
+        margin-bottom: 12px;
+
+        img {
+            height: 24px;
+        }
+    }
+
+    .contents {
+        text-align: center;
+
+        h3 {
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        p {
+            color: rgba($heading, $alpha: 0.6);
+            font-size: 14px;
+            font-weight: 500;
+            margin-top: 3px;
+        }
+    }
+}

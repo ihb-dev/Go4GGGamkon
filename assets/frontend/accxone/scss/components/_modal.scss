@@ -1,0 +1,45 @@
+@use "../utils" as *;
+
+/*----------------------------------------*/
+/* Modal styles
+/*----------------------------------------*/
+
+.modal-large {
+    --bs-modal-width: 760px;
+
+    @media #{$sm} {
+        --bs-modal-width: calc(100vw - 30px);
+    }
+
+    @media #{$md} {
+        --bs-modal-width: 90%;
+    }
+}
+
+.modal-medium {
+    --bs-modal-width: 645px;
+    --bs-modal-height: 500px;
+
+    @media #{$sm} {
+        --bs-modal-width: calc(100vw - 30px);
+    }
+}
+
+.logout-modal-contents {
+    text-align: center;
+    padding: 30px;
+
+    @media #{$sm} {
+        padding: 20px;
+    }
+
+    .heading {
+        color: var(--td-heading);
+        font-size: 30px;
+        font-weight: 600;
+
+        @media #{$xs,$sm} {
+            font-size: 24px;
+        }
+    }
+}

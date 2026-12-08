@@ -1,0 +1,33 @@
+@use "../utils" as *;
+
+/*----------------------------------------*/
+/* No data found styles
+/*----------------------------------------*/
+.no-data-found {
+    text-align: center;
+    padding: 10px 10px;
+    margin: 0 auto;
+
+    img {
+        width: 50px;
+        height: 50px;
+        margin-bottom: 12px;
+    }
+
+    span {
+        font-weight: 500;
+        font-size: 16px;
+        display: block;
+        color: rgba($heading, $alpha: .6);
+    }
+
+    &.is-light {
+        img {
+            filter: invert(1);
+        }
+
+        span {
+            color: rgba($white, $alpha: .6);
+        }
+    }
+}

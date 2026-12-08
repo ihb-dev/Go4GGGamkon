@@ -1,0 +1,33 @@
+:root {
+  // font family declaration
+  --td-heading-font: "Exo 2", sans-serif;
+  --td-body-font: "Exo 2", sans-serif;
+  --td-ff-fontawesome: "Font Awesome 6 Free";
+
+  // color declaration
+
+  // Common Color
+  --td-white: hsl(0, 0%, 100%);
+  --td-black: hsl(0, 0%, 0%);
+  --td-placeholder: hsla(0, 0%, 0%, 0.5);
+  --td-selection: hsl(0, 0%, 0%);
+
+  // Heading Color
+  --td-heading: #1E1D25;
+
+  // Theme Color
+  --td-primary: #ff5463;
+  --td-primary-rgb: 255, 84, 99;
+  --td-gray: #F2F1F2;
+  --td-ternary: rgba(30, 29, 37, 0.1);
+
+  // Text Color
+  --td-text-primary: rgba(30, 29, 37, 0.6);
+
+  //bg color
+  --td-bg-1: rgba(30, 29, 37, 0.06);
+  --td-bg-2: rgba(255, 84, 99, 0.1);
+
+  //border color
+  --td-border-1: rgba(30, 29, 37, 0.16);
+}

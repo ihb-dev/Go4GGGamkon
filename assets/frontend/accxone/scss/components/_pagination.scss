@@ -1,0 +1,64 @@
+@use "../utils" as *;
+
+/*----------------------------------------*/
+/* Pagination styles
+/*----------------------------------------*/
+.td-pagination {
+  ul {
+    @include flexbox();
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+
+    li {
+      list-style: none;
+
+      a {
+        width: 40px;
+        height: 40px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        inset-inline-end: 0;
+        top: 50%;
+        font-weight: 500;
+        font-size: 14px;
+        font-size: 14px;
+        @include border-radius(50%);
+        background: var(--td-white);
+        border: 1px solid rgba($heading, $alpha: 0.15);
+        background: var(--td-white);
+
+        &:hover {
+          background-color: var(--td-primary);
+          color: var(--td-white);
+          border-color: var(--td-primary);
+        }
+
+        i {
+          font-size: 14px;
+          font-size: 14px;
+        }
+      }
+
+      .current {
+        width: 40px;
+        height: 40px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        inset-inline-end: 0;
+        top: 50%;
+        font-weight: 500;
+        font-size: 14px;
+        font-size: 14px;
+        background-color: var(--td-primary);
+        color: var(--td-white);
+        @include border-radius(50%);
+        border-color: var(--td-primary);
+      }
+    }
+  }
+}

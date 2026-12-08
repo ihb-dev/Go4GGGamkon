@@ -1,0 +1,104 @@
+@use "../../utils" as *;
+
+/*----------------------------------------*/
+/* Flash sale style
+/*----------------------------------------*/
+.flash-sale-shapes {
+    .shape-one {
+        position: absolute;
+        bottom: 48px;
+        inset-inline-start: 50px;
+        pointer-events: none;
+    }
+
+    .shape-two {
+        position: absolute;
+        top: 30px;
+        right: 34%;
+        pointer-events: none;
+    }
+
+    .shape-three {
+        position: absolute;
+        inset-inline-end: 78px;
+        bottom: 47px;
+        pointer-events: none;
+    }
+}
+
+.flash-sale-heading {
+    border-bottom: 1px solid rgba($heading, $alpha: 0.16);
+
+    .left-side {
+        display: flex;
+        align-content: center;
+
+        .section-title {
+            color: var(--td-primary);
+        }
+    }
+
+    .flash-fire {
+        img {
+            height: 44px;
+        }
+    }
+}
+
+.flash-sale-one {
+    background: no-repeat;
+    background-size: 100% 100%;
+    background-position: center;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: end;
+    height: 100%;
+    padding-left: 42px;
+    padding-right: 20px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+
+    @media #{$xs,$sm,$md} {
+        justify-content: center;
+        width: 100%;
+    }
+}
+
+.flash-countdown {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    .time-block {
+        .time-number {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--td-white);
+        }
+
+        .time-label {
+            font-size: 14px;
+            font-weight: 500;
+            color: rgba($white, $alpha: 0.6);
+        }
+    }
+}
+
+.flash-sale-countdown {
+    background: no-repeat;
+    background-size: 100% 100%;
+    background-position: center;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    height: 100%;
+    padding-left: 42px;
+    padding-right: 20px;
+    padding-top: 13px;
+    padding-bottom: 13px;
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}

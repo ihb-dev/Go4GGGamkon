@@ -1,0 +1,148 @@
+@use "../utils" as *;
+
+/*----------------------------------------*/
+/* Accordion styles
+/*----------------------------------------*/
+.faq-style-one {
+    .accordion {
+        .accordion-button {
+            font-size: 18px;
+            background: transparent;
+            box-shadow: none;
+            color: var(--td-heading );
+            font-weight: 600;
+
+            @media #{$xs,$sm,$lg} {
+                font-size: 18px;
+            }
+
+            @media #{$xxs} {
+                font-size: 16px;
+            }
+
+            &:not(.collapsed) {
+                border-radius: 0;
+
+                span {
+                    color: var(--td-secondary);
+                }
+
+                .accordion-body {
+                    background: var(--td-white);
+                }
+
+                &::after {
+                    background-image: url(../images/faq/arrow-down.svg);
+                }
+            }
+
+            &::after {
+                position: absolute;
+                inset-inline-end: 20px;
+                content: "";
+                font-family: var(--td-ff-fontawesome);
+                font-size: 16px;
+                font-weight: 400;
+                text-align: center;
+                top: 50%;
+                transform: translateY(-50%);
+                background-image: url(../images/faq/arrow-up.svg);
+                filter: invert(0.1) brightness(0.8);
+                background-size: 20px;
+                background-repeat: no-repeat;
+                background-position: center;
+            }
+
+            span {
+                padding-inline-end: 10px;
+                display: inline-block;
+                transition: none;
+            }
+        }
+
+        .accordion-body {
+            background: transparent;
+            border-radius: 0;
+            padding: 0px 20px 20px 20px;
+
+            @media #{$xxs} {
+                padding-inline-start: 20px;
+                padding-inline-end: 20px;
+            }
+
+            .description {
+                color: rgba($heading, $alpha: 0.6);
+                font-size: 16px;
+                line-height: 26px;
+            }
+
+            .accordion-body-list {
+                margin-top: 14px;
+
+                ul {
+                    li {
+                        &:not(:last-child) {
+                            margin-bottom: 7px;
+                        }
+                    }
+                }
+            }
+        }
+
+        .accordion-item {
+            position: relative;
+            padding: 1px;
+            display: block;
+            background-color: rgba($primary, $alpha: 0.1);
+            border: 1px solid transparent;
+            border-radius: 16px;
+
+
+            &:not(:last-of-type) {
+                margin-bottom: 20px;
+            }
+
+            &:not(:first-of-type) {
+                border-top: 1px solid transparent;
+                border-top-left-radius: 16px;
+                border-top-right-radius: 16px;
+            }
+
+
+            &:last-of-type {
+                &>.accordion-collapse {
+                    border-bottom-right-radius: 0;
+                    border-bottom-left-radius: 0;
+                }
+            }
+
+            &:first-of-type {
+                .accordion-button {
+                    border-top-left-radius: 0;
+                    border-top-right-radius: 0;
+                }
+            }
+
+            &.accordion-active {
+                box-shadow: none;
+                border: 0;
+                background-color: rgba($primary, $alpha: 0.1);
+
+                .accordion-button {
+                    color: var(--td-heading);
+                }
+
+                &:not(:first-of-type) {
+                    border-top: transparent;
+                }
+            }
+        }
+
+        .accordion-header {
+            button {
+                padding: 18px 40px 20px 18px;
+                line-height: 1.5;
+            }
+        }
+    }
+}

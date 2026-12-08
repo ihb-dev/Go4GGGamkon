@@ -1,0 +1,69 @@
+@use "../../utils" as *;
+
+/*----------------------------------------*/
+/* Sellers rules style
+/*----------------------------------------*/
+.sellers-rules-list {
+    ul {
+        li {
+            .list-info {
+                display: flex;
+                align-items: flex-start;
+                gap: 20px;
+                @media #{$xs} {
+                    gap: 16px;
+                }
+
+                .icon {
+                    flex-shrink: 0;
+                    color: var(--td-heading);
+                    font-size: 24px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 40px;
+                    height: 40px;
+                    background-image: url("../images/icon/rules-circle.svg");
+                    background-repeat: no-repeat;
+                    background-position: center;
+                    background-size: contain;
+
+                    span {
+                        font-size: 18px;
+                        font-weight: 600;
+                    }
+                }
+
+                .contents {
+                    .title {
+                        font-size: 20px;
+                        font-weight: 600;
+                        margin-bottom: 12px;
+                        @media #{$xs} {
+                            font-size: 18px;
+                        }
+                    }
+
+                    .description {
+                        font-size: 16px;
+                        color: var(--td-text-primary);
+                    }
+                }
+            }
+
+            &:not(:last-child) {
+                margin-bottom: 30px;
+            }
+        }
+    }
+}
+
+.sellers-rules-thumb {
+    -webkit-mask-image: url(../images/sellers-rules/sellers-rules-mask.png);
+    mask-image: url(../images/sellers-rules/sellers-rules-mask.png);
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: contain;
+    width: 100%;
+    height: 100%;
+}

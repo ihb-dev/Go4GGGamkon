@@ -1,0 +1,121 @@
+@use '../../utils' as *;
+
+/*----------------------------------------*/
+/* Subscription plan style
+/*----------------------------------------*/
+.subscription-plan-item {
+    border: 1px solid rgba(25, 27, 30, 0.1);
+    border-radius: 16px;
+    position: relative;
+    z-index: 5;
+    transition: all 0.3s ease;
+
+    &:hover {
+        transform: translateY(-5px);
+    }
+
+    &.is-active {
+        border: 1px solid var(--td-primary);
+        filter: drop-shadow(0px 4px 30px rgba(255, 84, 99, 0.1));
+    }
+
+    .plan-top-wrap {
+        align-items: center;
+        padding: 12px;
+        background: var(--td-white);
+        box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.1);
+        border-radius: 20px;
+    }
+
+    .plan-top-info {
+        position: relative;
+        border-radius: 8px;
+        padding: 16px;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+
+        .plan-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 40px;
+            padding: 8px 24px;
+            background: var(--td-white);
+            border-radius: 100px;
+            display: inline-block;
+        }
+
+        .price-value {
+            font-size: 30px;
+            display: inline-block;
+            font-weight: 600;
+        }
+
+        .plan-rate {
+            font-size: 14px;
+            color: rgba($heading, $alpha: 0.6);
+            font-weight: 500;
+            top: -1px;
+        }
+
+        .price-badge {
+            padding: 6px 14px;
+            position: absolute;
+            right: 0px;
+            top: 0px;
+            background: linear-gradient(90deg, #FF8A66 0%, #F72DC2 46.15%, #7C2EDF 76.59%, #3F2FEE 99.37%);
+            border-radius: 4px 8px 0px 4px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--td-white);
+            font-family: var(--td-body-font);
+        }
+
+    }
+
+    .plan-actions {
+        margin-top: 40px;
+    }
+
+    .price-list {
+        padding: 25px 20px 20px;
+
+        ul {
+            li {
+                list-style: none;
+
+                &:not(:last-child) {
+                    margin-bottom: 16px;
+                }
+            }
+        }
+
+        .icon-list {
+            display: flex;
+            align-items: start;
+            gap: 10px;
+
+            .icon {
+                margin-top: 2px;
+                color: var(--td-heading);
+            }
+
+            .text {
+                font-weight: 500;
+                font-size: 14px;
+                color: var(--td-heading);
+            }
+
+            li {
+                list-style: none;
+                display: flex;
+                align-items: start;
+                gap: 6px;
+
+                &:not(:last-child) {
+                    margin-bottom: 20px;
+                }
+            }
+        }
+    }
+}

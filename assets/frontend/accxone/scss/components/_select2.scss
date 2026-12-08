@@ -1,0 +1,257 @@
+@use "../utils" as *;
+
+/*----------------------------------------*/
+/* Select2 customize
+/*----------------------------------------*/
+.select-input {
+	.select2-search--dropdown {
+		padding: 6px 6px;
+	}
+
+	.select2-results__option {
+		padding: 9px 12px;
+		user-select: none;
+		-webkit-user-select: none;
+		font-size: 14px;
+		border-radius: 6px;
+		color: var(--td-heading);
+		font-weight: 500;
+	}
+
+	.select2-container--default {
+		.select2-selection--single {
+			height: 52px;
+			border: 1px solid #e2e8f0;
+			border-radius: 8px;
+			background: var(--td-white);
+
+			&:focus {
+				border: 1px solid var(--td-primary);
+			}
+
+			.select2-selection__rendered {
+				font-size: 14px;
+				color: var(--td-heading);
+				line-height: 49px;
+				padding-inline-start: 15px;
+				font-weight: 400;
+			}
+
+
+			.select2-selection__arrow {
+				height: 50px;
+				position: absolute;
+				top: 1px;
+				inset-inline-end: 8px;
+				width: 20px;
+			}
+		}
+
+		.select2-search--dropdown {
+			.select2-search__field {
+				border: 1px solid rgba(0, 0, 0, 0.2);
+				border-radius: 6px;
+				padding: 0 10px;
+				height: 40px;
+				font-size: 14px;
+
+				&:focus {
+					border-color: rgba(36, 82, 249, 0.7);
+					background: transparent;
+					border: 1px solid rgba(0, 0, 0, 0.5);
+				}
+			}
+		}
+
+		.select2-results__option--highlighted.select2-results__option--selectable {
+			background-color: #F5F5F5;
+			color: var(--td-heading);
+		}
+
+		.select2-results__option--selected {
+			background-color: rgba($primary, $alpha: 0.2);
+		}
+	}
+
+	.select2-dropdown {
+		border: 1px solid rgba(0, 0, 0, 0.2);
+		background: var(--td-white);
+		box-shadow: 2.5px 2.5px 20px rgba(0, 0, 0, 0.1);
+		border-radius: 20px;
+		padding: 16px;
+
+		.img-icon {
+			width: auto;
+			height: 20px;
+			margin-inline-end: 5px;
+		}
+	}
+}
+
+.default-select {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	color: var(--td-white);
+	cursor: pointer;
+	font-size: 14px;
+	min-width: 180px;
+
+	.select2-container--default .select2-selection--single {
+		background-color: transparent;
+		border: 0;
+		border-radius: 4px;
+	}
+
+	.select2-search--dropdown {
+		padding: 6px 6px;
+	}
+
+	.select2-results__option {
+		padding: 7px 12px;
+		user-select: none;
+		-webkit-user-select: none;
+		font-size: 14px;
+		border-radius: 6px;
+		color: var(--td-white);
+		font-weight: 500;
+	}
+
+	.select2-container--default {
+		.select2-selection--single {
+			height: 40px;
+			background: rgba(255, 255, 255, 0.08);
+			border: 1px solid rgba($heading, $alpha: 0.16);
+			border-radius: 40px;
+
+			&:focus {
+				border: 1px solid var(--td-primary);
+			}
+
+			.select2-selection__rendered {
+				font-size: 14px;
+				color: var(--td-heading);
+				line-height: 40px;
+				padding-inline-start: 15px;
+				font-weight: 500;
+			}
+
+			.select2-selection__arrow {
+				height: 40px;
+				position: absolute;
+				top: 1px;
+				inset-inline-end: 8px;
+				width: 20px;
+			}
+		}
+
+		.select2-search--dropdown {
+			.select2-search__field {
+				border: 1px solid rgba(0, 0, 0, 0.2);
+				border-radius: 6px;
+				padding: 0 10px;
+				height: 40px;
+				font-size: 14px;
+
+				&:focus {
+					border-color: rgba(36, 82, 249, 0.7);
+					background: transparent;
+					border: 1px solid rgba(0, 0, 0, 0.5);
+				}
+			}
+		}
+
+		.select2-results__option--highlighted.select2-results__option--selectable {
+			background-color: #F5F5F5;
+			color: var(--td-heading);
+		}
+
+		.select2-results__option--selected {
+			background-color: rgba($primary, $alpha: 0.5);
+		}
+	}
+
+	.select2-dropdown {
+		border: 1px solid rgba(0, 0, 0, 0.2);
+		background: #232434;
+		box-shadow: 2.5px 2.5px 20px rgba(0, 0, 0, 0.1);
+		border-radius: 20px;
+		padding: 14px 10px 20px 14px;
+
+		.img-icon {
+			width: auto;
+			height: 20px;
+			margin-inline-end: 5px;
+		}
+	}
+
+	.select2-container--default .select2-selection--single .select2-selection__arrow b {
+		position: absolute;
+		border-width: 0;
+		background-repeat: no-repeat;
+		background-size: 20px 19px;
+		transform-origin: center;
+		transition: transform 0.3s ease;
+		width: 8px;
+		height: 8px;
+		border-bottom: 1.5px solid rgba($heading, $alpha: 0.7);
+		border-inline-end: 1.5px solid rgba($heading, $alpha: 0.7);
+		top: 50%;
+		transform: translateY(-50%) rotate(45deg);
+
+		@include rtl {
+			border-inline-end: none;
+			border-inline-start: 1.5px solid rgba($heading, $alpha: 0.7);
+			transform: translateY(-50%) rotate(45deg);
+		}
+
+	}
+
+	.select2-container--default .select2-results>.select2-results__options {
+		max-height: 200px;
+		overflow-y: auto;
+		overflow-x: hidden;
+		padding-inline-end: rem(5);
+
+		&::-webkit-scrollbar {
+			width: rem(5);
+		}
+
+		&::-webkit-scrollbar-track {
+			background: #d6d6d6;
+			border-radius: rem(5);
+		}
+
+		&::-webkit-scrollbar-thumb {
+			background-image: linear-gradient(125deg, rgba(#080808, 0.4) 0%, rgba(#080808, 0.4) 100%);
+		}
+
+		&::-webkit-scrollbar-thumb:hover {
+			background: #555;
+		}
+	}
+
+	.select2-container--default.select2-container--open.select2-container--above .select2-selection--single,
+	.select2-container--default.select2-container--open.select2-container--above .select2-selection--multiple {
+		border-top-left-radius: 40px;
+		border-top-right-radius: 40px;
+	}
+
+	.select2-container--default.select2-container--open.select2-container--below .select2-selection--single,
+	.select2-container--default.select2-container--open.select2-container--below .select2-selection--multiple {
+		border-top-left-radius: 40px;
+		border-top-right-radius: 40px;
+	}
+
+	.select2-container--default.select2-container--open.select2-container--below .select2-selection--single,
+	.select2-container--default.select2-container--open.select2-container--below .select2-selection--multiple {
+		border-top-left-radius: 40px;
+		border-top-right-radius: 40px;
+	}
+
+	.select2-container--default.select2-container--open.select2-container--below .select2-selection--single,
+	.select2-container--default.select2-container--open.select2-container--below .select2-selection--multiple {
+		border-bottom-left-radius: 40px;
+		border-bottom-right-radius: 40px;
+	}
+}

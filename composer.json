@@ -1,0 +1,123 @@
+{
+    "name": "laravel/laravel",
+    "type": "project",
+    "version": "1.0.6",
+    "description": "The Laravel Framework.",
+    "keywords": [
+        "framework",
+        "laravel"
+    ],
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "ext-curl": "*",
+        "ext-zip": "*",
+        "antimech/coinbase": "^0.13",
+        "bacon/bacon-qr-code": "^2.0",
+        "barryvdh/laravel-debugbar": "^3.7",
+        "charlesassets/laravel-perfectmoney": "^1.0.6",
+        "coderflex/laravel-ticket": "^2.1",
+        "coingate/coingate-php": "^4.1",
+        "cryptomus/api-php-sdk": "^1.0",
+        "elegantly/laravel-translator": "^3.2",
+        "guzzlehttp/guzzle": "^7.8",
+        "jenssegers/agent": "^2.6",
+        "koel/dotenv-editor": "^2.2",
+        "laravel/framework": "^12.0",
+        "laravel/sanctum": "^4.0",
+        "laravel/scout": "^10.0",
+        "laravel/socialite": "^5.21",
+        "mews/purifier": "^3.3",
+        "mollie/laravel-mollie": "^3.0",
+        "pragmarx/google2fa-laravel": "^2.3",
+        "pragmarx/google2fa-qrcode": "^3.0",
+        "pusher/pusher-php-server": "^7.2",
+        "remotelywork/installer": "dev-main",
+        "rickselby/laravel-gate-cache": "^3.9",
+        "spatie/laravel-permission": "^6.0",
+        "stripe/stripe-php": "^9.8",
+        "twilio/sdk": "^7.3",
+        "unicodeveloper/laravel-paystack": "^1.0"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.9.1",
+        "laravel/breeze": "^2.0",
+        "laravel/pint": "^1.0",
+        "mockery/mockery": "^1.4.4",
+        "nunomaduro/collision": "^8.0",
+        "phpunit/phpunit": "^11.0",
+        "laravel/tinker": "^2.10"
+    },
+    "autoload": {
+        "classmap": [
+            "modules/Payment"
+        ],
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        },
+        "files": [
+            "app/helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-assets --ansi --force"
+        ],
+        "post-root-package-install": [
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi"
+        ]
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "./modules/installer",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "./modules/Payment/Perfectmoney/laravel-perfectmoney",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "./modules/Payment/Paystack/paystack",
+            "options": {
+                "symlink": true
+            }
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

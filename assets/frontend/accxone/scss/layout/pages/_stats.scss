@@ -1,0 +1,32 @@
+@use '../../utils' as *;
+
+/*----------------------------------------*/
+/* Stats styles
+/*----------------------------------------*/
+.stats-grid {
+    .stat {
+        text-align: center;
+    }
+
+    .stat {
+        text-align: center;
+
+    }
+
+    .stat-number {
+        font-size: 40px;
+        font-weight: 600;
+        color: var(--td-primary);
+        display: block;
+        margin-bottom: 5px;
+        @media #{$xs} {
+            font-size: 32px;
+        }
+    }
+
+    .stat-label {
+        color: rgba($heading, $alpha: 0.6);
+        font-size: 14px;
+        font-weight: 500;
+    }
+}

@@ -1,0 +1,61 @@
+@use "../utils" as *;
+
+/*----------------------------------------*/
+/* Heading styles
+/*----------------------------------------*/
+.common-bg-color {
+  background: rgba(30, 29, 37, 0.06);
+}
+
+.section-title {
+  color: var(--td-heading);
+  font-size: 30px;
+  font-weight: 600;
+  line-height: normal;
+
+  @media #{$md} {
+    font-size: 28px;
+  }
+
+  @media #{$xs} {
+    font-size: 26px;
+  }
+
+  &-white {
+    color: var(--td-white);
+  }
+}
+
+.section-header {
+  &-2 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &-3 {
+    position: relative;
+
+    .section-title {
+      text-align: center;
+
+      @media #{$xs} {
+        text-align: left;
+      }
+    }
+
+    .view-all-button {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      inset-inline-end: 0;
+
+      @include rtl {
+        inset-inline-end: auto;
+        inset-inline-start: 0;
+      }
+    }
+  }
+}
