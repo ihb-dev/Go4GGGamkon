@@ -68,7 +68,7 @@ return [
                 'name' => 'site_title', // unique name for field
                 'label' => 'Site Title', // you know what label it is
                 'rules' => 'required|min:2|max:50', // validation rule of laravel
-                'value' => 'Gamkon', // default value if you want
+                'value' => 'GO4GG', // default value if you want
             ],
 
             // [
@@ -776,7 +776,7 @@ return [
                 'name' => 'meta_description', // unique name for field
                 'label' => 'Meta Description', // you know what label it is
                 'rules' => 'required', // validation rule of laravel
-                'value' => 'Gamkon is a fully online banking system.', // default value if you want
+                'value' => 'GO4GG is a fully online banking system.', // default value if you want
             ],
             [
                 'type' => 'text', // input fields type

@@ -15,7 +15,7 @@ return [
     |
     */
 
-    'name' => env('APP_NAME', 'Gamkon'),
+    'name' => env('APP_NAME', 'GO4GG'),
     'version' => '2.0.3',
     'license_key' => env('LICENSE_KEY'),
 
