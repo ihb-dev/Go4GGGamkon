@@ -1,0 +1,8 @@
+# GO4GG - storage is private (sessions, logs, cache); uploads live in /assets
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
