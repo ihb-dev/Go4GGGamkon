@@ -55,7 +55,7 @@
                                             <td>{!! substr($mySqlVersion, 0, 3) >= 5.7 ? $success : $error !!} </td>
                                         </tr>
                                         <tr>
-                                            <td><strong>{{ __('Gamkon Version') }}</strong></td>
+                                            <td><strong>{{ __('GO4GG Version') }}</strong></td>
                                             <td>---</td>
                                             <td>{{ config('app.version') }}</td>
                                             <td>{!! $success !!} </td>

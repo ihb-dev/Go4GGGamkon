@@ -31,10 +31,10 @@ class XSS
             // social logins
             'services.google.client_id' => setting('google_client_id', 'social_login'),
             'services.google.client_secret' => setting('google_secret_key', 'social_login'),
-            'services.google.redirect' => isDevMode() ? 'http://localhost/gamkon/social/login/google/callback' : route('social.login.callback', ['provider' => 'google']),
+            'services.google.redirect' => isDevMode() ? 'http://localhost/go4gg/social/login/google/callback' : route('social.login.callback', ['provider' => 'google']),
             'services.facebook.client_id' => setting('facebook_client_id', 'social_login'),
             'services.facebook.client_secret' => setting('facebook_secret_key', 'social_login'),
-            'services.facebook.redirect' => isDevMode() ? 'http://localhost/gamkon/social/login/facebook/callback' : route('social.login.callback', ['provider' => 'facebook']),
+            'services.facebook.redirect' => isDevMode() ? 'http://localhost/go4gg/social/login/facebook/callback' : route('social.login.callback', ['provider' => 'facebook']),
         ]);
 
         return $next($request);

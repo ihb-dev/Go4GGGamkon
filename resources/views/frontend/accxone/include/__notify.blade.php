@@ -1,4 +1,4 @@
-{{-- filepath: e:\laragon\www\gamkon\resources\views\frontend\accxone\include\__notify.blade.php --}}
+{{-- filepath: e:\laragon\www\go4gg\resources\views\frontend\accxone\include\__notify.blade.php --}}
 <div class="alert-show-status">
     @if (session('notify'))
         @php

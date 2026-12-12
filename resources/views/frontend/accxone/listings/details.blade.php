@@ -1,4 +1,4 @@
-{{-- filepath: e:\laragon\www\gamkon\resources\views\frontend\accxone\listings\details.blade.php --}}
+{{-- filepath: e:\laragon\www\go4gg\resources\views\frontend\accxone\listings\details.blade.php --}}
 @extends('frontend::layouts.app', ['bodyClass' => 'home-2'])
 @section('title')
     {{ __($listing->product_name) . ' - ' . setting('site_title') }}

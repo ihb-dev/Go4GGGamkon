@@ -1,4 +1,4 @@
-{{-- filepath: e:\laragon\www\gamkon\resources\views\frontend\accxone\auth\register.blade.php --}}
+{{-- filepath: e:\laragon\www\go4gg\resources\views\frontend\accxone\auth\register.blade.php --}}
 @extends('frontend::layouts.auth')
 
 @section('title')
